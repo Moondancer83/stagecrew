@@ -1,0 +1,12 @@
+{
+  "name": "@moondancer83/stagecrew",
+  "version": "1.0.0",
+  "description": "Install and update the Stagecrew director workflow and specialist agents for Codex",
+  "type": "module",
+  "bin": { "stagecrew": "bin/stagecrew.js" },
+  "files": ["bin", "src", "bundle", "CONTEXT.md"],
+  "engines": { "node": ">=20" },
+  "publishConfig": { "access": "public" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "semver": "^7.8.6" }
+}
